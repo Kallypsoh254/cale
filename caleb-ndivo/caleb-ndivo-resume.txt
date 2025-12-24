@@ -1,0 +1,127 @@
+Caleb Ndivo
+Systems Architect & Cloud Infrastructure Specialist
+
+Contact Information:
+Email: kallypsoh254@gmail.com
+Phone: +254 797 510 941
+Location: Nairobi, Kenya
+LinkedIn: linkedin.com/in/calebndivo
+GitHub: github.com/calebndivo
+
+Professional Summary:
+Senior Systems Architect with 8+ years of experience designing and implementing high-scale distributed systems. Expertise in cloud-native architectures, microservices, and infrastructure automation. Proven track record of architecting systems that handle millions of requests daily with zero downtime. Passionate about building resilient, scalable, and secure infrastructure solutions.
+
+Core Competencies:
+• Cloud Architecture (AWS, GCP, Azure)
+• Microservices & Service Mesh (Istio, Linkerd)
+• Infrastructure as Code (Terraform, CloudFormation)
+• Container Orchestration (Kubernetes, Docker)
+• DevOps & CI/CD (Jenkins, GitLab CI, GitHub Actions)
+• Monitoring & Observability (Prometheus, Grafana, ELK Stack)
+• Security (Zero Trust, OAuth, JWT, Encryption)
+• Database Design (PostgreSQL, MongoDB, Redis, Cassandra)
+• API Design & REST/GraphQL
+• Performance Optimization & Load Balancing
+
+Professional Experience:
+
+Senior Systems Architect
+TechSavvy Solutions, Nairobi, Kenya
+January 2022 - Present
+
+• Architected and implemented a service mesh infrastructure handling 100M+ daily requests with 99.99% uptime
+• Designed zero-trust security architecture reducing security incidents by 95%
+• Led migration of monolithic applications to microservices, improving deployment frequency by 10x
+• Implemented automated infrastructure provisioning using Terraform and Kubernetes
+• Established comprehensive monitoring stack with Prometheus and Grafana
+• Mentored junior architects and conducted architecture reviews for critical systems
+
+Systems Architect
+CloudTech Kenya, Nairobi, Kenya
+March 2019 - December 2021
+
+• Designed and deployed Kubernetes-based platform serving 50M+ users
+• Implemented multi-region disaster recovery solution with RTO < 5 minutes
+• Architected API gateway solution handling 10k+ RPS with sub-100ms latency
+• Developed infrastructure automation reducing deployment time from days to hours
+• Established DevSecOps practices integrating security into CI/CD pipelines
+• Collaborated with product teams to design scalable data architectures
+
+Infrastructure Engineer
+DataTech Solutions, Nairobi, Kenya
+June 2017 - February 2019
+
+• Built and maintained high-availability PostgreSQL clusters serving 1M+ transactions daily
+• Implemented Redis caching layer reducing database load by 70%
+• Designed monitoring and alerting systems for 500+ microservices
+• Automated infrastructure deployment using Ansible and Docker
+• Optimized cloud costs by 40% through right-sizing and reserved instances
+• Participated in 24/7 on-call rotation ensuring system reliability
+
+Education:
+
+Bachelor of Science in Computer Science
+Cooperative University of Kenya, Nairobi, Kenya
+2011 - 2015
+
+• Focus: Computer Science and Information Technology
+• Relevant Coursework: Data Structures, Algorithms, Computer Networks, Operating Systems, Software Engineering
+
+Certifications:
+
+• AWS Certified Solutions Architect - Professional
+• Google Cloud Professional Cloud Architect
+• Certified Kubernetes Administrator (CKA)
+• HashiCorp Certified: Terraform Associate
+• Certified Information Systems Security Professional (CISSP)
+
+Key Projects:
+
+1. Global Service Mesh Implementation (2023)
+   • Architected Istio-based service mesh for 200+ microservices
+   • Implemented mTLS encryption and traffic management
+   • Achieved 99.99% uptime and reduced latency by 30%
+
+2. Zero-Trust Security Platform (2022)
+   • Designed identity-aware proxy architecture
+   • Integrated OAuth 2.0 and JWT token validation
+   • Reduced unauthorized access incidents by 95%
+
+3. Multi-Region Disaster Recovery (2021)
+   • Implemented active-active architecture across 3 regions
+   • Automated failover with < 5 minute RTO
+   • Ensured data consistency using eventual consistency patterns
+
+4. High-Performance API Gateway (2020)
+   • Built custom API gateway handling 10k+ RPS
+   • Implemented rate limiting, caching, and circuit breakers
+   • Achieved sub-100ms response times at scale
+
+Technical Skills:
+
+Programming Languages:
+• Go, Python, JavaScript/Node.js, Java, C++
+
+Infrastructure & Tools:
+• Kubernetes, Docker, Terraform, Ansible
+• AWS (EC2, S3, Lambda, RDS, EKS), GCP, Azure
+• Prometheus, Grafana, ELK Stack, Jaeger
+• PostgreSQL, MongoDB, Redis, Cassandra
+• Nginx, HAProxy, Istio, Linkerd
+
+Soft Skills:
+• Technical Leadership & Mentoring
+• Architecture Review & Design
+• Cross-functional Collaboration
+• Problem Solving & Innovation
+• Communication & Presentation
+
+Publications & Speaking:
+
+• "Service Mesh Patterns for Enterprise Microservices" - CloudNative Conference 2023
+• "Zero Trust Architecture in Practice" - DevOps Days 2022
+• Blog: "Building Resilient Systems" - Medium.com/@calebndivo
+• Open Source Contributor: Kubernetes, Istio, Prometheus projects
+
+References:
+Available upon request.

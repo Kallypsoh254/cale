@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Caleb Ndivo Resume</title>
+  
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</head>
+<style>
+  /* General Body and Layout */
+
+body {
+
+    font-family: 'Lato', sans-serif;
+
+    color: #333;
+
+    line-height: 1.6;
+
+    margin: 0;
+
+    padding: 0;
+
+    background-color: #f0f2f5;
+
+}
+
+.resume-container {
+
+    display: flex;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    background-color: #fff;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Sidebar Styling */
+
+.sidebar {
+
+    background-color: #f8f9fa;
+
+    padding: 30px 20px;
+
+    color: #333;
+
+    width: 300px;
+
+    border-right: 1px solid #e0e0e0;
+
+}
+
+.sidebar header {
+
+    border-bottom: 2px solid #0056b3;
+
+    padding-bottom: 15px;
+
+    margin-bottom: 20px;
+
+}
+
+.sidebar h1 {
+
+    font-size: 2.2em;
+
+    font-weight: 700;
+
+    color: #0056b3;
+
+    margin: 0;
+
+}
+
+.sidebar h2 {
+
+    font-size: 1.1em;
+
+    font-weight: 400;
+
+    margin: 5px 0 0;
+
+    color: #666;
+
+}
+
+.sidebar h3 {
+
+    font-size: 1.2em;
+
+    color: #0056b3;
+
+    border-bottom: 1px solid #dcdcdc;
+
+    padding-bottom: 5px;
+
+    margin-top: 25px;
+
+    margin-bottom: 15px;
+
+}
+
+.sidebar .skills-list h4 {
+
+    font-size: 1em;
+
+    color: #444;
+
+    margin: 10px 0 5px;
+
+}
+
+.sidebar ul {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+.sidebar li {
+
+    margin-bottom: 10px;
+
+    font-size: 0.9em;
+
+}
+
+.sidebar li a {
+
+    color: #333;
+
+    text-decoration: none;
+
+}
+
+.sidebar li a:hover {
+
+    text-decoration: underline;
+
+}
+
+.sidebar .fas, .sidebar .fab {
+
+    margin-right: 10px;
+
+    color: #0056b3;
+
+}
+
+/* Main Content Styling */
+
+.main-content {
+
+    flex-grow: 1;
+
+    padding: 30px;
+
+}
+
+.main-content h3 {
+
+    font-size: 1.5em;
+
+    color: #0056b3;
+
+    border-bottom: 2px solid #e0e0e0;
+
+    padding-bottom: 5px;
+
+    margin-top: 0;
+
+    margin-bottom: 20px;
+
+}
+
+/* Experience & Education Sections */
+
+.job, .edu-item {
+
+    margin-bottom: 25px;
+
+}
+
+.job-header, .edu-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: baseline;
+
+}
+
+.job h4, .edu-item h4 {
+
+    font-size: 1.2em;
+
+    margin: 0;
+
+    color: #333;
+
+}
+
+.job-dates, .edu-school {
+
+    font-style: italic;
+
+    font-size: 0.9em;
+
+    color: #777;
+
+}
+
+.job ul {
+
+    list-style-type: disc;
+
+    margin-left: 20px;
+
+    padding: 0;
+
+    margin-top: 10px;
+
+}
+
+.job li {
+
+    margin-bottom: 8px;
+
+}
+
+/* Projects Section Styling */
+
+.projects {
+
+    margin-top: 30px;
+
+}
+
+.project-item {
+
+    margin-bottom: 25px;
+
+    padding: 15px;
+
+    background-color: #f9f9f9;
+
+    border-left: 4px solid #0056b3;
+
+    border-radius: 4px;
+
+}
+
+.project-item h4 {
+
+    font-size: 1.2em;
+
+    color: #0056b3;
+
+    margin: 0 0 5px 0;
+
+    font-weight: 600;
+
+}
+
+.project-role {
+
+    display: block;
+
+    font-size: 0.9em;
+
+    color: #666;
+
+    font-style: italic;
+
+    margin-bottom: 8px;
+
+}
+
+.project-item p {
+
+    margin: 8px 0;
+
+    line-height: 1.5;
+
+    color: #444;
+
+}
+
+.project-tech {
+
+    display: block;
+
+    font-size: 0.85em;
+
+    color: #777;
+
+    font-family: 'Courier New', monospace;
+
+    background-color: #e8f4f8;
+
+    padding: 4px 8px;
+
+    border-radius: 3px;
+
+    margin-top: 8px;
+
+}
+
+/* Print Styles */
+
+@media print {
+
+    body {
+
+        background: #fff;
+
+    }
+
+    .resume-container {
+
+        box-shadow: none;
+
+        max-width: 100%;
+
+        margin: 0;
+
+    }
+
+    .sidebar {
+
+        border-right: 1px solid #e0e0e0;
+
+    }
+
+    a {
+
+        text-decoration: none;
+
+        color: #000;
+
+    }
+
+}
+</style>
+<body>
+
+    <div class="resume-container">
+
+        <aside class="sidebar">
+
+            <header>
+
+                <h1>CALEB</h1>
+
+                <h2>Software Engineer   Tech Enthusiast   Problem Solver</h2>
+
+            </header>
+
+            
+
+            <section class="contact-info">
+
+                <h3><i class="fas fa-user-circle"></i> Contact</h3>
+
+                <ul>
+
+                    <li><i class="fas fa-phone-alt"></i> +254 797 510 941</li>
+
+                    <li><i class="fas fa-envelope"></i> kallypsoh254@email.com</li>
+
+                    <li><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/caleb-ndivo">linkedin.com/in/caleb-ndivo</a></li>
+
+                    <li><i class="fas fa-link"></i> <a href="https://calebndivo.netlify.app">portfolio</a></li>
+
+                </ul>
+
+            </section>
+
+            
+
+            <section class="skills">
+
+                <h3><i class="fas fa-tools"></i> Skills</h3>
+
+                <div class="skills-list">
+
+                    <h4>Programming & Scripting</h4>
+
+                    <p>Python, Java, JavaScript, C++, HTML, CSS</p>
+
+                    
+
+                    <h4>Cloud & Infrastructure</h4>
+
+                    <p>AWS (EC2, S3), Azure, Docker, Kubernetes, CI/CD, Linux</p>
+
+                    
+
+                    <h4>Databases</h4>
+
+                    <p>SQL, MongoDB</p>
+
+                    
+
+                    <h4>Cybersecurity</h4>
+
+                    <p>Penetration Testing, Vulnerability Assessment, Security Auditing</p>
+
+                </div>
+
+            </section>
+
+            
+
+            <section class="certs">
+
+                <h3><i class="fas fa-award"></i> Certifications</h3>
+
+                <ul>
+
+                    <li>Certified Ethical Hacker (CEH)</li>
+
+                    <li>AWS Certified Solutions Architect</li>
+
+                </ul>
+
+            </section>
+
+        </aside>
+
+        
+
+        <main class="main-content">
+
+            <section class="summary">
+
+                <h3>Summary</h3>
+
+                <p>A versatile and results-driven <strong>Software Engineer and Cybersecurity specialist</strong> with over 5 years of experience driving full-stack development, optimizing system performance, and fortifying network security. Adept at leveraging Python and cloud technologies (AWS, Azure) to deliver robust solutions and with a proven track record of reducing security vulnerabilities by 30% and improving application performance by 20%. Seeking to leverage my diverse technical skill set to innovate and solve complex challenges.</p>
+
+            </section>
+
+            
+
+            <section class="experience">
+
+                <h3>Experience</h3>
+
+                <div class="job">
+
+                    <div class="job-header">
+
+                        <h4>Software Engineer | Acme Corp</h4>
+
+                        <span class="job-dates">2020 - Present</span>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Engineered and maintained full-stack web applications using <strong>Python and Django</strong>, resulting in a 20% increase in user engagement.</li>
+
+                        <li>Optimized key backend algorithms, which enhanced application performance by <strong>20%</strong> and reduced server load.</li>
+
+                        <li>Spearheaded a critical feature development within a <strong>5-person Agile team</strong>, ensuring a successful and on-time major product launch.</li>
+
+                    </ul>
+
+                </div>
+
+                
+
+                <div class="job">
+
+                    <div class="job-header">
+
+                        <h4>System Administrator | Beta Solutions</h4>
+
+                        <span class="job-dates">2018 - 2020</span>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Administered and secured a network infrastructure of <strong>50+ Linux and Windows servers</strong>, ensuring 99.9% uptime.</li>
+
+                        <li>Pioneered the implementation of new <strong>security protocols</strong>, resulting in a <strong>30% reduction</strong> in network security breaches over one year.</li>
+
+                        <li>Authored Bash and Python scripts to <strong>automate daily system tasks</strong>, cutting manual administrative time by an estimated 15 hours per week.</li>
+
+                    </ul>
+
+                </div>
+<div class="job">
+    <div class="job-header">
+        <h4>Freelance Software Developer | Self-Employed</h4>
+        <span class="job-dates">2020 - Present</span>
+    </div>
+    <ul>
+        <li>Developed custom web applications and APIs for small businesses using Python, JavaScript, and MySQL.</li>
+        <li>Implemented security hardening, vulnerability scanning, and backup strategies for client systems.</li>
+        <li>Created automation scripts that saved clients over 10 hours weekly in repetitive tasks.</li>
+    </ul>
+</div>
+
+            </section>
+
+<section class="education">
+    <h3>Education</h3>
+
+    <div class="edu-item">
+        <h4>Bachelor of Science in Computer Science</h4>
+        <span class="edu-school">Cooperative University of Kenya | 2020</span>
+    </div>
+
+    <div class="edu-item">
+        <h4>Diploma in Information Technology</h4>
+        <span class="edu-school">Blessed College | 2017</span>
+    </div>
+
+    <div class="edu-item">
+        <h4>Online Professional Certifications</h4>
+        <span class="edu-school">Various Platforms (Coursera, Udemy, Google Digital Skills)</span>
+    </div>
+</section>
+                 
+
+            <section class="projects">
+                <h3>Key Projects</h3>
+
+                <div class="project-item">
+                    <h4>Omniscient Risk</h4>
+                    <span class="project-role">FinTech / Core Engine Architect</span>
+                    <p>Re-engineered a legacy risk evaluation engine into a Rust-based micro-kernel processing 15M transactions/sec with 0.8ms P99 latency. Achieved 65% cost reduction while improving performance by 7500x.</p>
+                    <span class="project-tech">Rust • gRPC • PostgreSQL • Apache Kafka</span>
+                </div>
+
+                <div class="project-item">
+                    <h4>Titan Mesh</h4>
+                    <span class="project-role">SRE / Cloud-Native Platform Engineer</span>
+                    <p>Developed a self-healing service mesh on Kubernetes that automated traffic shaping and canary deployments across 4 regions. Reduced deployment time from 2-4 hours to 3 minutes with 100% automation.</p>
+                    <span class="project-tech">Go • Kubernetes • Istio • Envoy</span>
+                </div>
+
+                <div class="project-item">
+                    <h4>Nexus Stream</h4>
+                    <span class="project-role">Real-Time Data Platform Architect</span>
+                    <p>Built a distributed event streaming platform handling 2B+ events daily with exactly-once delivery guarantees. Achieved 99.999% delivery rate with sub-100ms end-to-end latency.</p>
+                    <span class="project-tech">Apache Kafka • Apache Flink • Redis • ClickHouse</span>
+                </div>
+
+                <div class="project-item">
+                    <h4>Sentinel Guard</h4>
+                    <span class="project-role">Security Architect / Zero Trust Implementation</span>
+                    <p>Implemented zero-trust security architecture with automated threat detection and response across multi-cloud infrastructure. Reduced response time from 4 hours to <1 second with <0.1% false positives.</p>
+                    <span class="project-tech">Cilium • Falco • HashiCorp Vault • Open Policy Agent</span>
+                </div>
+
+                <div class="project-item">
+                    <h4>Atlas Platform</h4>
+                    <span class="project-role">Infrastructure Architect / DevOps Engineer</span>
+                    <p>Designed and deployed a multi-cloud infrastructure orchestration platform with automated disaster recovery and cost optimization. Achieved 40% cost reduction and <15min RTO across 3 cloud providers.</p>
+                    <span class="project-tech">Terraform • Ansible • AWS • GCP</span>
+                </div>
+
+                <div class="project-item">
+                    <h4>Quantum Pay</h4>
+                    <span class="project-role">Payment Systems Architect</span>
+                    <p>Architected a high-throughput payment processing system with distributed transactions and regulatory compliance automation. Processes 50K TPS with 99.98% success rate and <2ms latency.</p>
+                    <span class="project-tech">Java • Spring Boot • Cassandra • Redis</span>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
